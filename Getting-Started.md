@@ -2,7 +2,7 @@
 
 ## 定义上下文 RequestHime
 
-```
+```python
 req = RequestHime(10000000, 'your-secret', 6)
 ```
 
@@ -22,14 +22,14 @@ req = RequestHime(10000000, 'your-secret', 6)
 
 要想使用这些 API，首先要传入定义好的请求上下文。
 
-```
+```python
 req = RequestHime(10000000, 'your-secret', 6)
 gameserver = gs(req)
 ```
 
 然后就可以开始干好事了：
 
-```
+```python
 # 查询玩家数据
 players = gameserver.searchPlayers([123456,345676,421234])
 for player in players:
